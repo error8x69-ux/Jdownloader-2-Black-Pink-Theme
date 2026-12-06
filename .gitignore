@@ -1,0 +1,7 @@
+# Local JDownloader backups, test installations, and downloaded distributions.
+.black-pink-theme/
+*.jar
+*.zip
+*.log
+.DS_Store
+Thumbs.db

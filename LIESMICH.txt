@@ -1,0 +1,70 @@
+JDOWNLOADER 2 - BLACK + PINK
+Pink: RGB 255, 0, 70 / #FF0046
+
+INSTALLATION (Windows)
+1. Diese ZIP vollstaendig in einen eigenen Ordner entpacken.
+2. JDownloader ueber Datei > Beenden vollstaendig schliessen.
+3. Installieren.cmd doppelklicken.
+4. Falls gefragt: den Ordner angeben, in dem JDownloader.jar liegt.
+5. JDownloader normal starten.
+
+Die meisten Installationen unter %LOCALAPPDATA%\JDownloader 2 werden
+automatisch gefunden. Es werden keine Administratorrechte benoetigt,
+wenn der JDownloader-Ordner fuer den Benutzer beschreibbar ist.
+
+ENTHALTEN
+- Schwarze Flaechen und pinke Schrift, auch bei der Prozentanzeige.
+- Pinke Umrandungen fuer Dropdowns und inaktive Tabs.
+- Checkboxen: leer = pinker Rand, aktiv = pink mit schwarzem Haekchen.
+- Entsprechend unterscheidbare Radiobuttons.
+- Installationsskript, Wiederherstellung und Java-Quellcode.
+
+Eine von Windows gezeichnete Titelleiste verwendet weiterhin die eigene
+Windows-Akzentfarbe des jeweiligen Computers.
+
+RUECKGAENGIG
+JDownloader beenden und Rueckgaengig.cmd starten.
+Die Sicherung liegt im JDownloader-Ordner unter .black-pink-theme.
+Der Ordner muss bis zur Wiederherstellung erhalten bleiben.
+Andere Programmeinstellungen werden bei der Wiederherstellung beibehalten.
+
+NACH JDOWNLOADER-UPDATES
+Updates koennen Theme-Dateien oder die pinke Prozentanzeige ersetzen.
+Dann JDownloader beenden und Installieren.cmd erneut ausfuehren.
+Die Wiederherstellung ueberschreibt keine inzwischen aktualisierten JARs
+mit einer aelteren Programmversion.
+
+VORAUSSETZUNGEN
+Windows PowerShell 5.1 oder neuer und Java 8 oder neuer mit java.desktop.
+Das Skript verwendet bevorzugt JDownloaders mitgeliefertes Java.
+Das Black-Eye-Theme muss in JDownloader vorhanden sein.
+Die Installation mit Java 25 und den JDownloader-Dateien vom 06.12.2026
+wurde geprueft. Fuer andere Versionen ist die Kompatibilitaet nicht
+garantiert; ein unbekannter Fortschritts-Renderer fuehrt zum Abbruch,
+bevor installierte Dateien ersetzt werden.
+
+OPTIONALER AUFRUF IN POWERSHELL
+.\Theme.ps1 -JDownloaderPath 'D:\Programme\JDownloader 2'
+.\Theme.ps1 -Action Restore -JDownloaderPath 'D:\Programme\JDownloader 2'
+Optional kann -JavaPath 'C:\Pfad\zu\java.exe' angegeben werden.
+
+WAS DAS SKRIPT AENDERT
+- libs\laf\syntheticaBlackEye.jar: Farben und Steuerelement-Grafiken.
+- cfg\laf\SyntheticaBlackEyeLookAndFeel.json: Theme-Farbwerte.
+- cfg\org.jdownloader.settings.GraphicalUserInterfaceSettings.json:
+  nur die Auswahl des Themes (lookandfeeltheme = BLACK_EYE).
+- JDownloader.jar: nur die Standard-Schriftfarbe des
+  Fortschritts-Renderers ExtProgressColumn.getDefaultForeground().
+
+DATEN UND WEITERGABE
+Dieses Paket enthaelt keine Accounts, Passwoerter, Downloadlisten,
+persoenlichen Einstellungen oder JDownloader-Programmdateien.
+Die mitgelieferten Java-Klassen wurden fuer Java 8 kompiliert.
+Die Theme-Dateien werden erst beim Installieren aus den lokal vorhandenen
+JDownloader-Dateien erzeugt. Es gibt keine Downloads und keine Telemetrie.
+Zum Weitergeben nur dieses ZIP schicken, nicht den JDownloader-Ordner
+oder dessen Sicherungsordner.
+
+Die selbst erstellten Skripte und Java-Hilfsklassen dieses Pakets duerfen
+verwendet, veraendert und weitergegeben werden (MIT-Lizenz, siehe LICENSE).
+JDownloader und Synthetica behalten ihre jeweiligen eigenen Lizenzen.

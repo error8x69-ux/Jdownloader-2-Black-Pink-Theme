@@ -2,9 +2,15 @@
 
 Schwarze Oberfläche für **JDownloader 2** mit pinker Schrift und Akzenten in **RGB 255, 0, 70 · `#FF0046`**.
 
+**Downloadfenster**
+
 [![Jdownloader 2 Black Pink Theme: Downloadfenster mit Dateinamen und pinker Fortschrittsanzeige](assets/theme-preview.jpg)](assets/theme-preview.jpg)
 
-Originalaufnahme des Downloadfensters in **2560 × 1440 Pixeln**. Zum Vergrößern auf das Bild klicken.
+**Einstellungen**
+
+[![Jdownloader 2 Black Pink Theme: Einstellungen mit pinker Schrift, Checkboxen und Dropdowns](assets/settings-preview.jpg)](assets/settings-preview.jpg)
+
+Beide Originalaufnahmen in **2560 × 1440 Pixeln**. Zum Vergrößern auf das jeweilige Bild klicken.
 
 **[Theme herunterladen (ZIP)](https://github.com/error8x69-ux/Jdownloader-2-Black-Pink-Theme/releases/latest/download/JDownloader-Black-Pink-FF0046.zip)**
 
